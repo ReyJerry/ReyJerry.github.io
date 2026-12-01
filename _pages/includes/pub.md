@@ -30,7 +30,7 @@ Yutian Jiang<sup>†</sup>, **Ruijie Li<sup>†</sup>**, Sisuo Lyu<sup>†</sup>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='images/SpecAct.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/SpecAct.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [SpecAct: Speculative Tool Execution for Efficient Multimodal Agents]() \\
