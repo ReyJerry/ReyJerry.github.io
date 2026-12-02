@@ -8,6 +8,6 @@
 - None
 
 # 💻 Internships
-- *2026.07 - present*, Research Intern - LLM Efficient Architecture, WXG, Tencent.
-- *2026.01 - 2026.04*, Research Intern - LLM Efficient Architecture, Data, ByteDance.
+- *2026.07 - present*, Research Intern - LLM Efficient Architecture, WXG, Tencent <img src='./images/tx.png' style='width: 4em;'>.
+- *2026.01 - 2026.04*, Research Intern - LLM Efficient Architecture, Data, ByteDance <img src='./images/bt.png' style='width: 4em;'>.
 - *2023.03 - 2025.06*, Part-time Research Assistant, TSMC Intelligent Software Engineering Laboratory and DUT Artificial Intelligence Institute.
