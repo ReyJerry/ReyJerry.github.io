@@ -13,7 +13,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='images/PHBA_framework.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027, Dec. 2026</div><img src='images/PHBA_framework.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [PHBA: Prefix-State Hybrid Block Attention](https://arxiv.org/abs/2610.08527) \\
@@ -30,7 +30,7 @@ Yutian Jiang<sup>†</sup>, **Ruijie Li<sup>†</sup>**, Sisuo Lyu<sup>†</sup>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027, Dec 2027</div><img src='images/SpecAct.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027, Dec. 2026</div><img src='images/SpecAct.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [SpecAct: Speculative Tool Execution for Efficient Multimodal Agents]() \\
@@ -40,7 +40,7 @@ Shaokun Liu, Yansong Sun, **Ruijie Li**, Jiarui Tu, Huangxun Chen<sup>*</sup>
 
 ### 🔎 Interpretability
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='images/ReNA.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027, Dec. 2026</div><img src='images/ReNA.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [ReNA: Detecting Contextual Hallucinations in RAG via Reference-Contrast Neuron Atlas]() \\
